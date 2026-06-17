@@ -1,0 +1,64 @@
+/* INFO SEGUGIO */
+
+body {
+    font-family: Inter, sans-serif;
+}
+
+.main {
+    max-width: 1400px !important;
+}
+
+.MuiAvatar-root {
+    border-radius: 50% !important;
+}
+
+.message-content {
+    line-height: 1.7;
+}
+
+.markdown-body {
+    font-size: 15px;
+}
+
+.header-title {
+    font-weight: 700;
+}
+
+.chat-container {
+    padding-top: 20px;
+}
+
+/* Chat più pulita */
+
+#messages-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Titolo */
+
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+/* Input utente */
+
+textarea {
+    border-radius: 12px !important;
+}
+
+/* Messaggi */
+
+.message {
+    border-radius: 12px;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+}
